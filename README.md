@@ -60,7 +60,7 @@ interface-para-todos/
 
 O site está publicado por meio do GitHub Pages.
 
-**Acesse a versão online:** [INSIRA AQUI O LINK DO SEU SITE]
+[**Acesse a versão online:**](https://estephani143.github.io/projeto-de-extensao-ux-ui/)
 
 Para visualizar o projeto localmente:
 
@@ -69,12 +69,6 @@ Para visualizar o projeto localmente:
 3. Execute o arquivo `index.html` em seu navegador.
 
 Não é necessário instalar dependências ou configurar um servidor para visualizar as páginas.
-
-## 🌱 Projeto de extensão
-
-A aplicação foi desenvolvida como parte de uma ação extensionista realizada na empresa **Mega AB**, em Duque de Caxias – RJ, em 20 de outubro de 2026.
-
-A iniciativa incluiu uma apresentação presencial sobre acessibilidade digital e a divulgação do site educativo por meio de um QR Code, alcançando aproximadamente 15 colaboradores.
 
 ## 🎓 Finalidade acadêmica
 
